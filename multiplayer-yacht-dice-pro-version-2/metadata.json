@@ -1,0 +1,5 @@
+{
+  "name": "Multiplayer Yacht Dice Pro version 2",
+  "description": "A high-performance 4-player Yacht Dice game featuring frequency-array scoring, bitmasking straight detection, and a professional UI/UX based on authoritative server architecture research.",
+  "requestFramePermissions": []
+}
